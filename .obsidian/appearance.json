@@ -3,5 +3,8 @@
   "cssTheme": "Primary",
   "baseFontSizeAction": true,
   "baseFontSize": 15,
-  "showRibbon": true
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "wider-notes"
+  ]
 }

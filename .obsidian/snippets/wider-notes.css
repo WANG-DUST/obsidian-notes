@@ -1,0 +1,7 @@
+/* Widen the note body. The Primary theme defaults to --file-line-width: 40rem.
+   Change 60rem below to adjust (e.g. 52rem = slightly wider, 72rem = much wider). */
+body.theme-light,
+body.theme-dark {
+  --file-line-width: 60rem;
+  --file-max-line-width: 92%;
+}
