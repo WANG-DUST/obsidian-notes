@@ -49,6 +49,38 @@
   "fullHtml": false,
   "history": [
     {
+      "ts": 1796709334786,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "Motivating example",
+          "zh": "激励示例",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "Motivating example|激励示例",
+      "file": "5. Monte Carlo Methods",
+      "page": null
+    },
+    {
+      "ts": 1796708890253,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "Here “data” means the agent’s interaction experience",
+          "zh": "这里的“数据”是指代理的交互体验",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "Here “data” means the agent’s interaction experience|这里的“数据”是指代理的交互体验",
+      "file": "5. Monte Carlo Methods",
+      "page": null
+    },
+    {
       "ts": 1794668834846,
       "via": "火山",
       "pairs": [
