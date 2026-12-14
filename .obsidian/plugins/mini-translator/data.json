@@ -49,6 +49,22 @@
   "fullHtml": false,
   "history": [
     {
+      "ts": 1797239861213,
+      "via": "谷歌",
+      "pairs": [
+        {
+          "en": "Unrolling confirms it reproduces the plain average",
+          "zh": "展开确认它再现了简单平均值",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "Unrolling confirms it reproduces the plain average|展开确认它再现了简单平均值",
+      "file": "6. Stochastic Approximation",
+      "page": null
+    },
+    {
       "ts": 1796709334786,
       "via": "火山",
       "pairs": [
