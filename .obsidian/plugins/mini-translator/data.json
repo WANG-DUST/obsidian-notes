@@ -49,6 +49,118 @@
   "fullHtml": false,
   "history": [
     {
+      "ts": 1797335708902,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "means the noise has no bias in either direction, whatever the history",
+          "zh": "意味着无论历史如何，噪音都不会偏向任何方向",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "means the noise has no bias in either direction, whatever the history|意味着无论历史如何，噪音都不会偏向任何方向",
+      "file": "6. Stochastic Approximation",
+      "page": null
+    },
+    {
+      "ts": 1797335673622,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "the average of 𝜂k given everything that happened before",
+          "zh": "考虑到之前发生的一切k的平均值",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "the average of 𝜂k given everything that happened before|考虑到之前发生的一切k的平均值",
+      "file": "6. Stochastic Approximation",
+      "page": null
+    },
+    {
+      "ts": 1797335365600,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "derivative (slope) of g with respect to w",
+          "zh": "g相对于w的导数（斜率）",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "derivative (slope) of g with respect to w|g相对于w的导数（斜率）",
+      "file": "6. Stochastic Approximation",
+      "page": null
+    },
+    {
+      "ts": 1797330961064,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "This is what makes SA powerful compared with gradient-based root finders.",
+          "zh": "与基于梯度的根查找器相比，这就是SA强大的原因。",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "This is what makes SA powerful compared with gradient-based root finders.|与基于梯度的根查找器相比，这就是SA强大的原因。",
+      "file": "6. Stochastic Approximation",
+      "page": null
+    },
+    {
+      "ts": 1797330670914,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "With a constant 𝛼: wk+1 =(1 -𝛼)wk +𝛼xk, so the sample from j steps ago has weight 𝛼(1 -𝛼)j. Recent samples count more, old ones are gradually forgotten. This is exactly the fix for the “stale returns” pitfall noted in 5. Monte Carlo Methods (end of 5.6). When the policy changes, the returns’ distribution changes. The 1/k average keeps old returns forever, while a constant step tracks the moving target (see the code demo below).",
+          "zh": "使用常数： wk+1=（1-）wk+xk，因此j步前的样本具有权重（1-）j。最近的样本计数更多，旧的样本逐渐被遗忘。这正是5.蒙特卡洛方法（5.6结尾）中提到的“陈旧回报”陷阱的修复方法。当策略发生变化时，回报的分布会发生变化。1/k平均值永远保持旧回报，而常数步长跟踪移动目标（参见下面的代码演示）。",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "With a constant 𝛼: wk+1 =(1 -𝛼)wk +𝛼xk, so the sample from j steps ago has weight 𝛼(1 -𝛼)j. Recent samples count more, old ones are gradually forgotten. This is exactly the fix for the “stale returns” pitfall noted in 5. Monte Carlo Methods (end of 5.6). When the policy changes, the returns’ distribution changes. The 1/k average keeps old returns forever, while a constant step tracks the moving target (see the code demo below).|使用常数： wk+1=（1-）wk+xk，因此j步前的样本具有权重（1-）j。最近的样本计数更多，旧的样本逐渐被遗忘。这正是5.蒙特卡洛方法（5.6结尾）中提到的“陈旧回报”陷阱的修复方法。当策略发生变化时，回报的分布会发生变化。1/k平均值永远保持旧回报，而常数步长跟踪移动目标（参见下面的代码演示）。",
+      "file": "6. Stochastic Approximation",
+      "page": null
+    },
+    {
+      "ts": 1797330295674,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "This is exactly the fix for the “stale returns” pitfall noted in 5. Monte Carlo Methods (end of 5.6).",
+          "zh": "这正是5.蒙特卡洛方法（5.6结尾）中提到的“陈旧回报”陷阱的修复方法。",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "This is exactly the fix for the “stale returns” pitfall noted in 5. Monte Carlo Methods (end of 5.6).|这正是5.蒙特卡洛方法（5.6结尾）中提到的“陈旧回报”陷阱的修复方法。",
+      "file": "6. Stochastic Approximation",
+      "page": null
+    },
+    {
+      "ts": 1797330271840,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "so the sample from j steps ago has weight",
+          "zh": "所以j步前的样品有重量",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "so the sample from j steps ago has weight|所以j步前的样品有重量",
+      "file": "6. Stochastic Approximation",
+      "page": null
+    },
+    {
       "ts": 1797247722106,
       "via": "火山",
       "pairs": [

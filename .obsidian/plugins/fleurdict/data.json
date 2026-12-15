@@ -330,6 +330,28 @@
         "interval": 0,
         "proficiency": 0,
         "consecutiveCorrect": 0
+      },
+      {
+        "id": "1797334134080-7gxo3nh",
+        "word": "monotonically",
+        "type": "word",
+        "category": "未分类",
+        "meaning": "adverb 单调地",
+        "phonetic": "英 mɒnəˈtɒnɪklɪ",
+        "phoneticUK": "英 mɒnəˈtɒnɪklɪ",
+        "phoneticUS": "美 mɑːnəˈtɑːnɪkli",
+        "audioUrlUK": "https://dict.youdao.com/dictvoice?audio=monotonically&type=1",
+        "audioUrlUS": "https://dict.youdao.com/dictvoice?audio=monotonically&type=2",
+        "source": "paper notes/Reinforcement learning/Fundamental/6. Stochastic Approximation.md",
+        "context": "monotonically",
+        "createdAt": 1797334134080,
+        "reviewCount": 0,
+        "lastReviewed": 0,
+        "nextReview": 1797334134080,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "proficiency": 0,
+        "consecutiveCorrect": 0
       }
     ],
     "phrases": [],
