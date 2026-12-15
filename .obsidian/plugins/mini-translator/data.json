@@ -49,6 +49,38 @@
   "fullHtml": false,
   "history": [
     {
+      "ts": 1797247722106,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "With a constant 𝛼: wk+1 =(1 -𝛼)wk +𝛼xk, so the sample from j steps ago has weight 𝛼(1 -𝛼)j. Recent samples count more, old ones are gradually forgotten. This is exactly the fix for the “stale returns” pitfall noted in 5. Monte Carlo Methods (end of 5.6). When the policy changes, the returns’ distribution changes. The 1/k average keeps old returns forever, while a constant step tracks the moving target (see the code demo below)",
+          "zh": "使用常数： wk+1=（1-）wk+xk，因此j步前的样本具有权重（1-）j。最近的样本计数更多，旧的样本逐渐被遗忘。这正是5中提到的“陈旧回报”陷阱的修复方法。蒙特卡洛方法（5.6结尾）。当策略发生变化时，回报的分布会发生变化。1/k平均值永远保持旧回报，而常数步长跟踪移动目标（参见下面的代码演示）",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "With a constant 𝛼: wk+1 =(1 -𝛼)wk +𝛼xk, so the sample from j steps ago has weight 𝛼(1 -𝛼)j. Recent samples count more, old ones are gradually forgotten. This is exactly the fix for the “stale returns” pitfall noted in 5. Monte Carlo Methods (end of 5.6). When the policy changes, the returns’ distribution changes. The 1/k average keeps old returns forever, while a constant step tracks the moving target (see the code demo below)|使用常数： wk+1=（1-）wk+xk，因此j步前的样本具有权重（1-）j。最近的样本计数更多，旧的样本逐渐被遗忘。这正是5中提到的“陈旧回报”陷阱的修复方法。蒙特卡洛方法（5.6结尾）。当策略发生变化时，回报的分布会发生变化。1/k平均值永远保持旧回报，而常数步长跟踪移动目标（参见下面的代码演示）",
+      "file": "6. Stochastic Approximation",
+      "page": null
+    },
+    {
+      "ts": 1797247628876,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "For a general 𝛼k there is no closed form, but it still converges to 𝔼[X] under mild conditions on 𝛼k (6.2.2).",
+          "zh": "对于一般的k没有闭合形式，但在k（6.2.2）的温和条件下，它仍然收敛于[X]。",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "For a general 𝛼k there is no closed form, but it still converges to 𝔼[X] under mild conditions on 𝛼k (6.2.2).|对于一般的k没有闭合形式，但在k（6.2.2）的温和条件下，它仍然收敛于[X]。",
+      "file": "6. Stochastic Approximation",
+      "page": null
+    },
+    {
       "ts": 1797239861213,
       "via": "谷歌",
       "pairs": [
