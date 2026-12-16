@@ -49,6 +49,150 @@
   "fullHtml": false,
   "history": [
     {
+      "ts": 1797353294167,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "The book marks this section as mathematically intensive and optional. It is the tool that proves RM, and later Q-learning, converge.",
+          "zh": "本书将这一部分标记为数学密集型和可选的。它是证明RM和后来的Q学习收敛的工具。",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "The book marks this section as mathematically intensive and optional. It is the tool that proves RM, and later Q-learning, converge.|本书将这一部分标记为数学密集型和可选的。它是证明RM和后来的Q学习收敛的工具。",
+      "file": "6. Stochastic Approximation",
+      "page": null
+    },
+    {
+      "ts": 1797348731187,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "The RM algorithm wk+1 =wk -𝛼k(wk -xk) is exactly (6.4). So by Theorem 6.1, wk →𝔼[X] almost surely if ∑𝛼k =∞, ∑𝛼2 k <∞, and the samples {xk} are i.i.d. This holds for any distribution of X.",
+          "zh": "RM算法wk+1=wk-k（wk-xk）正好是（6.4）。所以根据定理6.1，wk→[X]几乎可以肯定，如果σk =∞, ∑𝛼2 k<∞，并且样本{xk}是i. i.d。这适用于X的任何分布。",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "The RM algorithm wk+1 =wk -𝛼k(wk -xk) is exactly (6.4). So by Theorem 6.1, wk →𝔼[X] almost surely if ∑𝛼k =∞, ∑𝛼2 k <∞, and the samples {xk} are i.i.d. This holds for any distribution of X.|RM算法wk+1=wk-k（wk-xk）正好是（6.4）。所以根据定理6.1，wk→[X]几乎可以肯定，如果σk =∞, ∑𝛼2 k<∞，并且样本{xk}是i. i.d。这适用于X的任何分布。",
+      "file": "6. Stochastic Approximation",
+      "page": null
+    },
+    {
+      "ts": 1797346569034,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "The noise 𝜂 =𝔼[X] -x is how far this particular sample lies from the mean; it averages to 0.",
+          "zh": "噪声=[X]-x是这个特定样本与平均值的距离；它的平均值为0。",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "The noise 𝜂 =𝔼[X] -x is how far this particular sample lies from the mean; it averages to 0.|噪声=[X]-x是这个特定样本与平均值的距离；它的平均值为0。",
+      "file": "6. Stochastic Approximation",
+      "page": null
+    },
+    {
+      "ts": 1797339787768,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "the unknown quantity we solve for (a mean, a root, or a parameter)",
+          "zh": "我们求解的未知量（平均值、根或参数）",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "the unknown quantity we solve for (a mean, a root, or a parameter)|我们求解的未知量（平均值、根或参数）",
+      "file": "6. Stochastic Approximation",
+      "page": null
+    },
+    {
+      "ts": 1797339695312,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "Turn “find 𝔼[X]” into root-finding",
+          "zh": "将“查找[X]”变成寻根",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "Turn “find 𝔼[X]” into root-finding|将“查找[X]”变成寻根",
+      "file": "6. Stochastic Approximation",
+      "page": null
+    },
+    {
+      "ts": 1797338437876,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "then wk converges almost surely (with probability 1)",
+          "zh": "那么wk几乎肯定会收敛（概率为1）",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "then wk converges almost surely (with probability 1)|那么wk几乎肯定会收敛（概率为1）",
+      "file": "6. Stochastic Approximation",
+      "page": null
+    },
+    {
+      "ts": 1797338382013,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "This is mild, and no Gaussian assumption is needed. Common special case: i.i.d. noise (independent, identically distributed) with 𝔼[𝜂k] =0 and 𝔼[𝜂2 k] <∞; since it is independent of the history, the conditional versions hold automatically.",
+          "zh": "这是温和的，不需要高斯假设。常见的特殊情况：i. i.d.噪声（独立的，同分布的），具有[k]=0和[2 k]<∞；由于它独立于历史，条件版本自动保持不变。",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "This is mild, and no Gaussian assumption is needed. Common special case: i.i.d. noise (independent, identically distributed) with 𝔼[𝜂k] =0 and 𝔼[𝜂2 k] <∞; since it is independent of the history, the conditional versions hold automatically.|这是温和的，不需要高斯假设。常见的特殊情况：i. i.d.噪声（独立的，同分布的），具有[k]=0和[2 k]<∞；由于它独立于历史，条件版本自动保持不变。",
+      "file": "6. Stochastic Approximation",
+      "page": null
+    },
+    {
+      "ts": 1797338275346,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "settle down",
+          "zh": "安顿下来",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "settle down|安顿下来",
+      "file": "6. Stochastic Approximation",
+      "page": null
+    },
+    {
+      "ts": 1797336849306,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "so steps cannot explode",
+          "zh": "所以台阶不会爆炸",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "so steps cannot explode|所以台阶不会爆炸",
+      "file": "6. Stochastic Approximation",
+      "page": null
+    },
+    {
       "ts": 1797335708902,
       "via": "火山",
       "pairs": [
