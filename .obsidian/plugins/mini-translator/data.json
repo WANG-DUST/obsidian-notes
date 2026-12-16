@@ -49,6 +49,22 @@
   "fullHtml": false,
   "history": [
     {
+      "ts": 1797413434034,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "State and action values are means of returns. TD learning will estimate them with updates of the same shape as (6.4): estimate ←estimate -𝛼 (estimate -sampledtarget). The difference is that the “sample” is built from a reward plus the current estimate of the next state’s value (bootstrapping). Seen as an RM algorithm solving the Bellman equation, the convergence of TD and Q-learning follows from this chapter’s theorems, including the step-size conditions ∑𝛼 =∞, ∑𝛼2 <∞",
+          "zh": "状态和行动值是回报的手段。TD学习将使用与（6.4）相同形状的更新来估计它们：估计←估计-（估计-sam😍target）。不同之处在于，“样本”是由奖励加上下一个状态价值的当前估计（无融资创业）构建的。被视为求解贝尔曼方程的RM算法，TD和Q-学习的收敛性遵循本章定理，包括步长条件 ∑𝛼 =∞, ∑𝛼2<∞",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "State and action values are means of returns. TD learning will estimate them with updates of the same shape as (6.4): estimate ←estimate -𝛼 (estimate -sampledtarget). The difference is that the “sample” is built from a reward plus the current estimate of the next state’s value (bootstrapping). Seen as an RM algorithm solving the Bellman equation, the convergence of TD and Q-learning follows from this chapter’s theorems, including the step-size conditions ∑𝛼 =∞, ∑𝛼2 <∞|状态和行动值是回报的手段。TD学习将使用与（6.4）相同形状的更新来估计它们：估计←估计-（估计-sam😍target）。不同之处在于，“样本”是由奖励加上下一个状态价值的当前估计（无融资创业）构建的。被视为求解贝尔曼方程的RM算法，TD和Q-学习的收敛性遵循本章定理，包括步长条件 ∑𝛼 =∞, ∑𝛼2<∞",
+      "file": "6. Stochastic Approximation",
+      "page": null
+    },
+    {
       "ts": 1797399232341,
       "via": "火山",
       "pairs": [
