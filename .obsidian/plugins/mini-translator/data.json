@@ -49,6 +49,22 @@
   "fullHtml": false,
   "history": [
     {
+      "ts": 1797399232341,
+      "via": "火山",
+      "pairs": [
+        {
+          "en": "an objective function to be minimized (e.g., a loss). Minimizing J is the same as finding the root of its derivative",
+          "zh": "要最小化的目标函数（例如，损失）。最小化J与找到其导数的根相同",
+          "sourceLanguage": "auto",
+          "targetLanguage": "zh-Hans",
+          "detectedLanguage": "en"
+        }
+      ],
+      "sig": "an objective function to be minimized (e.g., a loss). Minimizing J is the same as finding the root of its derivative|要最小化的目标函数（例如，损失）。最小化J与找到其导数的根相同",
+      "file": "6. Stochastic Approximation",
+      "page": null
+    },
+    {
       "ts": 1797353294167,
       "via": "火山",
       "pairs": [
